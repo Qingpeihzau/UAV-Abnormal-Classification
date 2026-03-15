@@ -1,0 +1,13 @@
+# Placeholder to keep directory in git
+# Add Abnormal embedding files here:
+# - Abnormal_Zone_Metapath_embedding.txt
+# - Abnormal_Visibility_Metapath_embedding.txt
+# - Abnormal_Time_Metapath_embedding.txt
+# - Abnormal_Season_Metapath_embedding.txt
+# - Abnormal_Phase_Metapath_embedding.txt
+# - Abnormal_Event_Metapath_embedding.txt
+# - Abnormal_Distance_towards_Metapath_embedding.txt
+# - Abnormal_Country_Metapath_embedding.txt
+# - Abnormal_Area_Metapath_embedding.txt
+# - Abnormal_Altitude_Metapath_embedding.txt
+# - Abnormal_Adverse_Weather_Metapath_embedding.txt

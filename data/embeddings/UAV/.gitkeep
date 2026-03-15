@@ -1,0 +1,9 @@
+# Placeholder to keep directory in git
+# Add UAV embedding files here:
+# - UAV_WakeTurbulence_Metapath_embedding.txt
+# - UAV_Operator_Metapath_embedding.txt
+# - UAV_Mission_Metapath_embedding.txt
+# - UAV_LandingGear_Metapath_embedding.txt
+# - UAV_Engine_Metapath_embedding.txt
+# - UAV_Autopilot_Metapath_embedding.txt
+# - UAV_Aircraft_Metapath_embedding.txt
